@@ -76,3 +76,15 @@ node scripts/check-api.mjs http://localhost:4100 1.0.0 staging
 - Спосіб розгортання та URL або причина локального варіанта:
 - Результат перевірки версії 1.1.0 та її коміту:
 - Ресурси, які зупинено або видалено:
+
+## Deployment & Configuration
+
+- **Local development:** `npm run dev`
+- **Tests:** `npm test`
+- **Environment variables:**
+    - `PORT` — порт сервера (на Render задається автоматично)
+    - `NODE_ENV` — режим роботи (`production`)
+    - `APP_ENV` — назва середовища (`production`)
+    - `APP_MESSAGE` — повідомлення у відповіді `/api/v1/info`
+- **GitHub Repository:** https://github.com/username05692/node-deployment-lab11
+- **Production API (Render):** https://node-deployment-lab11-o0to.onrender.com
